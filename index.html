@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <div class="card">
+    <h2>Online Application / Registration Form</h2>
+    <form id="regForm" action="submit.php" method="POST">
+      <div class="form-group">
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" required>
+        <div id="nameError" class="error">Please enter at least 3 characters.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required>
+        <div id="emailError" class="error">Please enter a valid email address.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number (10 digits) *</label>
+        <input type="tel" id="phone" name="phone" required>
+        <div id="phoneError" class="error">Please enter a valid 10-digit phone number.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth *</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <div class="form-group">
+        <label for="course">Select Course / Program *</label>
+        <select id="course" name="course" required>
+          <option value="">-- Choose a Program --</option>
+          <option value="B.E. Computer Science">B.E. Computer Science</option>
+          <option value="B.E. Information Science">B.E. Information Science</option>
+          <option value="B.E. Electronics & Comm.">B.E. Electronics & Comm.</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Residential Address *</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </div>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+  <script src="validate.js"></script>
+</body>
+</html>
